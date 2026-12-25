@@ -1,0 +1,3 @@
+# Zero required third-party dependencies!
+# anamol-wordlist-generator uses only the Python standard library
+# plus an optional C++17 native engine (g++ / clang++ / c++) for ultra-fast generation.

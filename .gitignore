@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Compiled binaries
+generator_bin
+generator_bin.exe
+anamol_wlgen/native/generator_bin
+anamol_wlgen/native/generator_bin.exe
+*.exe
+*.out
+*.o
+*.obj
+
+# Generated wordlists & local profiles
+*.txt
+!requirements.txt
+*.gz
+*.wlprofile.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
